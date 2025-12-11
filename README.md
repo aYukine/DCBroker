@@ -2,6 +2,10 @@
 
 A lightweight Python client for the DC-broker message broker system.
 
+## NOTE
+As of currently, this system is only usable by whitelisted user, no public account registration is allowed yet  
+If you wanna use this message broker system please contact phayuk168@gmail.com so he can make an account for you. Don't abuse the system  
+
 ### Installation
 
 ```bash
